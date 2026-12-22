@@ -6,9 +6,9 @@ grade:
  - subject: Math
    grade: A
  - subject: Science
-   grade: B
+   grade: A
  - subject: English
-   grade: C
+   grade: S
  - subject: History
-   grade: D
+   grade: A
 
