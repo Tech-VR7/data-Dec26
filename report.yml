@@ -4,11 +4,11 @@ city: Bangalore
 is_student: true
 grade:
  - subject: Math
-   grade: A
+   grade: A+
  - subject: Science
    grade: A
  - subject: English
-   grade: S
+   grade: A+
  - subject: History
    grade: A
 
